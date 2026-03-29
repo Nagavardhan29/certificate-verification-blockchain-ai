@@ -1,0 +1,171 @@
+/* Reset some defaults */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/*body {
+   margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+background: url("../images/bg2.avif") no-repeat center center fixed;
+  /* background: linear-gradient(135deg, #74b9ff, #a29bfe);*/
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url("../images/bg1.jpg") no-repeat center center fixed;
+  background-size: cover;   /* makes it fill the whole page */
+}
+
+/* Container for all forms */
+.form-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  width: 350px;
+  text-align: center;
+}
+
+/* Titles */
+.form-container h2 {
+  margin-bottom: 20px;
+  color: #2d3436;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Labels */
+.form-container label {
+  display: block;
+  text-align: left;
+  margin: 10px 0 5px;
+  font-size: 14px;
+  color: #636e72;
+}
+
+/* Inputs */
+.form-container input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #dfe6e9;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.form-container input:focus {
+  border-color: #0984e3;
+  box-shadow: 0 0 5px rgba(9, 132, 227, 0.3);
+}
+
+/* Buttons */
+.form-container button {
+  width: 100%;
+  padding: 12px;
+  background: #e17055;
+  border: none;
+  border-radius: 25px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.form-container button:hover {
+  background: #d35400;
+}
+
+/* Bottom link */
+.bottom-link {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.bottom-link a {
+  color: #6c5ce7;
+  text-decoration: none;
+}
+
+.bottom-link a:hover {
+  text-decoration: underline;
+}
+
+/* Index page boxes */
+.sections {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.box {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  border-radius: 12px;
+  width: 220px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.box h3 {
+  margin-bottom: 15px;
+  color: #2d3436;
+}
+
+.box .btn {
+  display: block;
+  margin: 10px 0;
+  padding: 10px;
+  background: #00b894;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.box .btn:hover {
+  background: #009874;
+}
+/* ===== Scrolling Welcome Banner ===== */
+.scrolling-banner {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 45px;
+  background: rgba(0, 0, 0, 0.6);
+  overflow: hidden;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+}
+
+.scrolling-banner span {
+  color: #f31010;
+  font-size: 20px;
+  font-weight: 600;
+  white-space: nowrap;
+  padding-left: 100%;
+  animation: scrollText 15s linear infinite;
+}
+
+/* Animation */
+@keyframes scrollText {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}

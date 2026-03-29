@@ -1,0 +1,106 @@
+/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: url('bg2.avif') no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Login & Register Form Container */
+.form-container {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  padding: 30px 40px;
+  width: 350px;
+  text-align: center;
+  color: #fff;
+}
+
+/* Title */
+.form-container h2 {
+  margin-bottom: 25px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Form Fields */
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px 15px 12px 40px;
+  border-radius: 25px;
+  font-size: 14px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  margin-bottom: 15px;
+
+  /* Constant border + glow */
+  border: 2px solid white;
+  box-shadow: 0 0 5px white;
+  outline: none;
+}
+
+
+input#username {
+  background: url('https://cdn-icons-png.flaticon.com/512/1077/1077063.png') no-repeat 10px center;
+  background-size: 20px;
+}
+
+input#password {
+  background: url('https://cdn-icons-png.flaticon.com/512/3064/3064155.png') no-repeat 10px center;
+  background-size: 20px;
+}
+input::placeholder {
+  color: #ccc;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #e96443;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #d64c33;
+}
+
+/* Signup response area */
+pre#signupResponse {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #fff;
+}
+
+/* Bottom link inside form box */
+.bottom-link {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #fff;
+}
+
+.bottom-link a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.bottom-link a:hover {
+  color: #ddd;
+}

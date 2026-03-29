@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Verifier Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    /* MAIN SPLIT CONTAINER */
+    .container {
+      display: flex;
+      width: 100vw;
+      height: 100vh;
+    }
+
+    /* LEFT SIDE IMAGE */
+    .left-section {
+      width: 50%;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .left-section img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* RIGHT SIDE BACKGROUND */
+    .right-section {
+      width: 50%;
+      height: 100%;
+      background: url("{{ url_for('static', filename='images/vbg2.png') }}")
+                  no-repeat center center;
+      background-size: cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* VERIFICATION CARD */
+    .card {
+      background: rgba(176, 127, 97, 0.92);
+      padding: 30px;
+      border-radius: 14px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+      width: 420px;
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #2d3436;
+    }
+
+    input, button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 12px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    button {
+      background: #22c55e;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+    }
+
+    button:hover {
+      background: #6c5ce7;
+    }
+
+    pre {
+      margin-top: 15px;
+      background: #f1f2f6;
+      padding: 10px;
+      border-radius: 8px;
+      max-height: 220px;
+      overflow-y: auto;
+      text-align: left;
+      font-size: 13px;
+    }
+
+    /* MOBILE RESPONSIVE */
+    @media (max-width: 900px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .left-section,
+      .right-section {
+        width: 100%;
+        height: 50vh;
+      }
+
+      body {
+        overflow: auto;
+      }
+    }
+    /* ===== Scrolling Welcome Banner ===== */
+.scrolling-banner {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 45px;
+  background: rgba(0, 0, 0, 0.6);
+  overflow: hidden;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+}
+
+.scrolling-banner span {
+  color: #f31010;
+  font-size: 20px;
+  font-weight: 600;
+  white-space: nowrap;
+  padding-left: 100%;
+  animation: scrollText 15s linear infinite;
+}
+
+/* Animation */
+@keyframes scrollText {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+.result-box {
+  margin-top: 20px;
+  padding: 18px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.result-real {
+  background-color: #e6fffa;
+  color: #065f46;
+  border: 2px solid #10b981;
+}
+
+.result-fake {
+  background-color: #fee2e2;
+  color: #7f1d1d;
+  border: 2px solid #ef4444;
+}
+
+.result-title {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.result-reason {
+  font-size: 14px;
+  font-weight: normal;
+}
+
+
+  </style>
+
+  <!-- BACKEND JS (DO NOT CHANGE) -->
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</head>
+
+<body data-page="verifier-home">
+    <div class="scrolling-banner">
+  <span>Welcome to Verification Page</span>
+</div>
+
+<div class="container">
+
+  <!-- LEFT IMAGE -->
+  <div class="left-section">
+    <img src="{{ url_for('static', filename='images/vbg.png') }}"
+         alt="Certificate Verification Illustration">
+  </div>
+
+  <!-- RIGHT SIDE -->
+  <div class="right-section">
+    <div class="card">
+      <h2>🔎 Certificate Verification</h2>
+
+      <!-- FORM (IDs MUST MATCH JS) -->
+      <form id="verifyForm" enctype="multipart/form-data">
+        <input type="file"
+               id="certificateFile"
+               name="certificateFile"
+               accept=".png,.jpg,.jpeg,.pdf"
+               required />
+        <button type="submit">Verify Certificate</button>
+      </form>
+
+      <div id="verifyResult"></div>
+
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

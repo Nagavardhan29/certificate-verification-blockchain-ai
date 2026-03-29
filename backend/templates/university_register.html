@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>University Register</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</head>
+<body data-page="university-register">
+  <div class="scrolling-banner">
+  <span>Welcome to University Registration Page</span>
+</div>
+
+  <div class="form-container">
+    <h2>University Registration</h2>
+
+    <form id="uniRegisterForm">
+      <label for="uni_name">University Name</label>
+      <input type="text" id="uni_name" placeholder="Enter university name" required />
+
+      <label for="uni_code">University Code</label>
+      <input type="text" id="uni_code" placeholder="Enter unique code" required minlength="3" />
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter password" required minlength="6" />
+
+      <button type="button" id="uniRegisterBtn">Register</button>
+    </form>
+
+    <p class="bottom-link">
+      Already registered? <a href="/university-login">Login</a>
+    </p>
+  </div>
+</body>
+</html>

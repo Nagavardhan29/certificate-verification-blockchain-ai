@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Certificate Verification System</title>
+
+    <!-- Correct way to load CSS in Flask -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styleindex.css') }}">
+
+    <!-- Correct way to load JS in Flask -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</head>
+<body data-page="index">
+    <div class="container">
+        <h1 class="title">Welcome to Certificate Verification System</h1>
+        <h2 class="subtitle">Using Blockchain and AI</h2>
+
+        <div class="sections">
+            <!-- University Section -->
+            <div class="box">
+                <h3>University Section</h3>
+                <a href="{{ url_for('auth.university_register') }}" class="btn">University Register</a>
+                <a href="{{ url_for('auth.university_login') }}" class="btn">University Login</a>
+            </div>
+
+            <!-- Verifier Section -->
+            <div class="box">
+                <h3>Verifier Section</h3>
+                <a href="{{ url_for('auth.verifier_register') }}" class="btn">Verifier Register</a>
+                <a href="{{ url_for('auth.verifier_login') }}" class="btn">Verifier Login</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
